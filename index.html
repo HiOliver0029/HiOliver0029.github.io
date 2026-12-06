@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>林席葦 Oliver Lin — NTU CSIE · AI, Systems &amp; HPC Portfolio</title>
+  <meta name="description" content="林席葦 (Oliver Lin / Si-Wei Lin) — 國立臺灣大學資訊工程研究所碩士生。專精於醫學影像深度學習、LLM 系統與安全性評測、GPU/HPC 平行運算、容器微服務與最佳化系統。" />
+  <meta property="og:title" content="林席葦 Oliver Lin — AI, Systems &amp; HPC Portfolio" />
+  <meta property="og:description" content="NTU CSIE M.S. (Medical Image Lab) · NTU IM B.S. (GPA 4.18, Top 8%) · TPEx, IBM &amp; Academia Sinica Intern." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/avatar.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F766E'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='system-ui,sans-serif' font-weight='700' font-size='28'%3EOL%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Oliver Lin Home">
+        <span class="brand-mark" aria-hidden="true">OL</span>
+        <span class="brand-text">
+          <strong id="brand-name">林席葦 Oliver</strong>
+          <small id="brand-sub">NTU CSIE M.S. · 2027</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation" id="desktop-nav">
+        <a href="#lens" data-nav="lens">角色視角</a>
+        <a href="#experience" data-nav="experience">經歷軌跡</a>
+        <a href="#projects" data-nav="projects">精選專案</a>
+        <a href="#skills" data-nav="skills">技術能力</a>
+        <a href="#honors" data-nav="honors">榮譽與國際</a>
+        <a href="#contact" data-nav="contact">聯絡方式</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="pill-toggle" id="lang-toggle" aria-label="Switch language between Traditional Chinese and English">
+          <span class="lang-opt active" data-lang="zh">中</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-opt" data-lang="en">EN</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#lens" data-nav="lens">角色視角</a>
+        <a href="#experience" data-nav="experience">經歷軌跡</a>
+        <a href="#projects" data-nav="projects">精選專案</a>
+        <a href="#skills" data-nav="skills">技術能力</a>
+        <a href="#honors" data-nav="honors">榮譽與國際</a>
+        <a href="#contact" data-nav="contact">聯絡方式</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="about">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-badge"></span>
+          </div>
+
+          <h1 class="hero-name">
+            <span id="hero-title-prefix"></span>
+            <span class="hero-name-accent" id="hero-title-accent"></span>
+          </h1>
+
+          <p class="hero-headline" id="hero-headline"></p>
+          <p class="hero-subhead" id="hero-subhead"></p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="cta-projects"></a>
+            <a href="assets/cv-zh.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="cta-cv-zh"></a>
+            <a href="assets/cv-en.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="cta-cv-en"></a>
+            <button type="button" class="btn btn-ghost" id="cta-copy-email"></button>
+          </div>
+
+          <div class="social-row">
+            <a href="https://github.com/HiOliver0029" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.42.36.79 1.07.79 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/si-wei-lin-cs-it-ds/" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21h-4V9Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://drive.google.com/drive/folders/1h-Jd1bhkmDSCeC9yjac8Y_CsKzzgwI2v?usp=drive_link" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <span>Drive Portfolio</span>
+            </a>
+            <a href="https://youtu.be/j2z_qvYj2Cs" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              <span>Intro Video</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Quick profile snapshot">
+          <div class="profile-card-top">
+            <img
+              src="assets/avatar.jpg"
+              alt="林席葦 Oliver Lin 個人照"
+              class="profile-avatar"
+              width="120"
+              height="180"
+              fetchpriority="high"
+            />
+            <div class="profile-meta">
+              <p class="mono-label">SNAPSHOT · TAIPEI</p>
+              <h2 id="card-name">林席葦</h2>
+              <p class="profile-role" id="card-role">NTU CSIE M.S. Candidate</p>
+              <div class="profile-badges">
+                <span class="mini-pill">IELTS 7.0 (S 7.5)</span>
+                <span class="mini-pill">TOEIC 935</span>
+              </div>
+            </div>
+          </div>
+
+          <dl class="profile-facts" id="profile-facts"></dl>
+        </aside>
+      </div>
+
+      <!-- Metrics Strip -->
+      <div class="container">
+        <div class="metrics-grid" id="metrics-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Role Lens Section -->
+    <section class="section section-alt" id="lens">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" id="lens-eyebrow"></p>
+          <h2 class="section-title" id="lens-title"></h2>
+          <p class="section-subtitle" id="lens-subtitle"></p>
+        </div>
+
+        <div class="lens-tabs" role="tablist" aria-label="Role perspectives" id="lens-tabs"></div>
+
+        <div class="lens-panel" id="lens-panel" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Timeline -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <p class="eyebrow" id="exp-eyebrow"></p>
+            <h2 class="section-title" id="exp-title"></h2>
+            <p class="section-subtitle" id="exp-subtitle"></p>
+          </div>
+          <div class="segmented-control" id="exp-tabs" role="tablist" aria-label="Timeline filter"></div>
+        </div>
+
+        <div class="timeline" id="timeline-list"></div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" id="proj-eyebrow"></p>
+          <h2 class="section-title" id="proj-title"></h2>
+          <p class="section-subtitle" id="proj-subtitle"></p>
+        </div>
+
+        <div class="projects-toolbar">
+          <div class="filter-pills" id="proj-filters" role="tablist" aria-label="Project categories"></div>
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="proj-search" class="search-input" autocomplete="off" aria-label="Search projects" />
+            <button type="button" id="proj-search-clear" class="search-clear" aria-label="Clear search" hidden>×</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+        <p class="empty-state" id="projects-empty" hidden></p>
+      </div>
+    </section>
+
+    <!-- Skills Matrix Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" id="skills-eyebrow"></p>
+          <h2 class="section-title" id="skills-title"></h2>
+          <p class="section-subtitle" id="skills-subtitle"></p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Honors & Global Experience Section -->
+    <section class="section section-alt" id="honors">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" id="honors-eyebrow"></p>
+          <h2 class="section-title" id="honors-title"></h2>
+          <p class="section-subtitle" id="honors-subtitle"></p>
+        </div>
+
+        <div class="honors-layout">
+          <div class="bento-card">
+            <h3 class="bento-title" id="awards-heading"></h3>
+            <ul class="honors-list" id="awards-list"></ul>
+          </div>
+
+          <div class="honors-right-col">
+            <div class="bento-card">
+              <h3 class="bento-title" id="global-heading"></h3>
+              <ul class="honors-list" id="global-list"></ul>
+            </div>
+
+            <div class="bento-card">
+              <h3 class="bento-title" id="lang-heading"></h3>
+              <div class="lang-bars" id="lang-bars"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <p class="eyebrow" id="contact-eyebrow"></p>
+          <h2 class="contact-title" id="contact-title"></h2>
+          <p class="contact-subtitle" id="contact-subtitle"></p>
+
+          <div class="contact-email-box">
+            <a href="mailto:hellooliver1717@gmail.com" class="contact-email-link">hellooliver1717@gmail.com</a>
+            <button type="button" class="btn btn-primary" id="contact-copy-btn"></button>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://github.com/HiOliver0029" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub · HiOliver0029</a>
+            <a href="https://www.linkedin.com/in/si-wei-lin-cs-it-ds/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+            <a href="https://drive.google.com/drive/folders/1h-Jd1bhkmDSCeC9yjac8Y_CsKzzgwI2v?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="contact-portfolio-btn"></a>
+            <a href="https://youtu.be/j2z_qvYj2Cs" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="contact-video-btn"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-note"></p>
+      <p class="mono-label" id="footer-updated"></p>
+    </div>
+  </footer>
+
+  <!-- Project Deep-Dive Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog" tabindex="-1">
+      <div class="modal-header">
+        <div>
+          <p class="mono-label" id="modal-meta"></p>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
