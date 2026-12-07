@@ -62,7 +62,7 @@ export const SITE_DATA = {
         eyebrow: "SELECTED WORKS",
         title: "精選專案與研究成果",
         subtitle: "涵蓋醫學影像 AI、LLM 安全與推論、高效能平行運算、微服務自動化、數學規劃與量化金融。點擊任一卡片查看架構與細節。",
-        searchPlaceholder: "搜尋專案或技術（CUDA、Gurobi、Docker...）",
+        searchPlaceholder: "搜尋專案或技術（CUDA、Docker...）",
         emptyState: "找不到符合條件的專案，請嘗試清除搜尋或切換分類。",
         viewDetails: "查看架構與細節",
         categories: {
