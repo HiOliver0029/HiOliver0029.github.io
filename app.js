@@ -273,7 +273,6 @@ function renderStaticCopy() {
   $("#contact-sub").textContent = copy.contactSection.subtitle;
   $("#contact-copy-btn").textContent = copy.contactSection.copyBtn;
   $("#contact-portfolio-btn").textContent = copy.contactSection.openPortfolio;
-  $("#contact-video-btn").textContent = copy.contactSection.watchIntro;
 
   $("#palette-input").placeholder = copy.palette.placeholder;
 

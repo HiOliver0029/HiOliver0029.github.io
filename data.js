@@ -7,7 +7,6 @@ export const SITE_DATA = {
     github: "https://github.com/HiOliver0029",
     linkedin: "https://www.linkedin.com/in/si-wei-lin-cs-it-ds/",
     drivePortfolio: "https://drive.google.com/drive/folders/1h-Jd1bhkmDSCeC9yjac8Y_CsKzzgwI2v?usp=drive_link",
-    taiwanVideo: "https://youtu.be/j2z_qvYj2Cs",
     avatar: "assets/avatar.jpg",
     cvZh: "assets/cv-zh.pdf",
     cvEn: "assets/cv-en.pdf",
@@ -105,7 +104,6 @@ export const SITE_DATA = {
         subtitle: "無論是 AI / 系統工程交流、開源合作，或是 2027 研替與預聘機會，都很歡迎直接寄信或在 LinkedIn / GitHub 聯繫。",
         copyBtn: "複製 Email",
         openPortfolio: "Google Drive 完整作品集",
-        watchIntro: "英文自我介紹影片",
       },
       palette: {
         placeholder: "輸入指令或搜尋專案、區塊（按 ESC 關閉）...",
@@ -208,7 +206,6 @@ export const SITE_DATA = {
         subtitle: "Whether it's AI/systems engineering, open-source ideas, or 2027 RDSS / full-time roles, feel free to reach out anytime.",
         copyBtn: "Copy Email",
         openPortfolio: "Full Google Drive Portfolio",
-        watchIntro: "English Intro Video",
       },
       palette: {
         placeholder: "Type a command, section, or project name (ESC to close)...",
