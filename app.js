@@ -331,7 +331,14 @@ function renderProjects() {
   empty.hidden = true;
   grid.innerHTML = filtered
     .map((p) => {
-      const quickLinks = (p.links || []).slice(0, 2);
+      const seenTypes = new Set();
+      const quickLinks = (p.links || [])
+        .filter((lnk) => {
+          if (seenTypes.has(lnk.type)) return false;
+          seenTypes.add(lnk.type);
+          return true;
+        })
+        .slice(0, 2);
       return `
         <article class="project-card" tabindex="0" role="button" data-project-id="${p.id}" aria-label="${escapeHtml(t(p, "title"))}">
           <div class="project-card-top">
@@ -348,12 +355,12 @@ function renderProjects() {
             <span class="project-cta">${escapeHtml(copy.viewDetails)} →</span>
             <div class="project-quick-links">
               ${quickLinks
-                .map(
-                  (lnk) =>
-                    `<a class="quick-link" href="${lnk.url}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${
-                      lnk.type === "github" ? "GitHub" : lnk.type === "video" ? "Demo" : "PDF"
-                    } ↗</a>`
-                )
+                .map((lnk) => {
+                  const label = state.lang === "zh" ? lnk.labelZh : lnk.labelEn;
+                  const shortText =
+                    lnk.type === "github" ? "GitHub" : lnk.type === "video" ? "Demo" : "PDF";
+                  return `<a class="quick-link" href="${lnk.url}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(label)}" onclick="event.stopPropagation()">${shortText}&nbsp;↗</a>`;
+                })
                 .join("")}
             </div>
           </div>
